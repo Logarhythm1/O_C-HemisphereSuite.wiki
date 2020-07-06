@@ -1,5 +1,3 @@
-# Changes to the stock firmware:
-
 ## Removed Applications:
 - Captain MIDI is disabled to make room for new applets.
 
