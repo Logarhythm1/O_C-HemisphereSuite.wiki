@@ -12,3 +12,7 @@ An output range parameter has been added, allowing you to constrain the pitch ou
 
 ### Step5
 Holding reset input high will suppress clock triggers, similar to an analogue sequencer.
+
+### (Quantization Scales)
+Some musically useful equal-temperment scales have been added to the set of available quantizer scales. They come from the Disting Mk.4 and are mostly intended to help with constraining generative music applets. They appear at the end of the list, just before the USER scales. These include:
+Major/Minor Triad, Maj/Min Triad + 6th, Maj/Min Triad +7th, root+5th, root +5th+6th, root +5th+7th, and Harmonic Minor. Other scales from the Disting already appear in the O&C set.
