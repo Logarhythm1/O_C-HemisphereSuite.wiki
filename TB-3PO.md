@@ -2,6 +2,8 @@ TB-3PO is a TB-303 style, pitch CV and gate pattern generator robot, capable of 
 
 Video overview: https://www.youtube.com/watch?v=AHC2zWnkjJY
 
+Synth Dad Tutorial: https://youtu.be/m08NMHuhFnE
+
 Controls
 
 - Digital Ins: 1:Clock,  2:Reset / Regenerate
